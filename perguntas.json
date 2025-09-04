@@ -1,0 +1,144 @@
+{
+    "facil": [
+      {
+        "question": "Qual é a idade mínima para ser aprendiz?",
+        "answers": [
+          { "text": "14 anos", "correct": true },
+          { "text": "12 anos", "correct": false },
+          { "text": "16 anos", "correct": false },
+          { "text": "18 anos", "correct": false }
+        ]
+      },
+      {
+        "question": "O aprendiz tem direito a carteira assinada?",
+        "answers": [
+          { "text": "Sim, como qualquer trabalhador contratado", "correct": true },
+          { "text": "Não, pois é um contrato especial", "correct": false },
+          { "text": "Somente após 1 ano de contrato", "correct": false },
+          { "text": "Apenas se a empresa quiser", "correct": false }
+        ]
+      },
+      {
+        "question": "O aprendiz tem direito ao 13º salário?",
+        "answers": [
+          { "text": "Sim, como qualquer trabalhador CLT", "correct": true },
+          { "text": "Não, aprendizes não têm esse direito", "correct": false },
+          { "text": "Apenas metade do 13º", "correct": false },
+          { "text": "Somente após 2 anos de contrato", "correct": false }
+        ]
+      },
+      {
+        "question": "O aprendiz tem direito a férias?",
+        "answers": [
+          { "text": "Sim, preferencialmente junto com as férias escolares", "correct": true },
+          { "text": "Não, apenas trabalhadores efetivos têm direito", "correct": false },
+          { "text": "Apenas 15 dias por ano", "correct": false },
+          { "text": "Somente se a empresa decidir conceder", "correct": false }
+        ]
+      },
+      {
+        "question": "O contrato de aprendizagem pode durar no máximo:",
+        "answers": [
+          { "text": "2 anos", "correct": true },
+          { "text": "1 ano", "correct": false },
+          { "text": "3 anos", "correct": false },
+          { "text": "5 anos", "correct": false }
+        ]
+      }
+    ],
+    "medio": [
+      {
+        "question": "Qual é a carga horária máxima de trabalho para um aprendiz que ainda não concluiu o ensino fundamental?",
+        "answers": [
+          { "text": "6 horas diárias", "correct": true },
+          { "text": "8 horas diárias", "correct": false },
+          { "text": "4 horas diárias", "correct": false },
+          { "text": "10 horas diárias", "correct": false }
+        ]
+      },
+      {
+        "question": "Qual é a carga horária máxima de trabalho para um aprendiz que já concluiu o ensino fundamental?",
+        "answers": [
+          { "text": "8 horas diárias", "correct": true },
+          { "text": "6 horas diárias", "correct": false },
+          { "text": "10 horas diárias", "correct": false },
+          { "text": "12 horas diárias", "correct": false }
+        ]
+      },
+      {
+        "question": "O aprendiz tem direito a FGTS? Qual é a alíquota?",
+        "answers": [
+          { "text": "Sim, 2% do salário", "correct": true },
+          { "text": "Não, aprendizes não têm FGTS", "correct": false },
+          { "text": "Sim, 8% do salário", "correct": false },
+          { "text": "Apenas 1% do salário", "correct": false }
+        ]
+      },
+      {
+        "question": "Quem fiscaliza o cumprimento da lei da aprendizagem nas empresas?",
+        "answers": [
+          { "text": "Ministério do Trabalho e Emprego (MTE)", "correct": true },
+          { "text": "A própria escola", "correct": false },
+          { "text": "Sindicato dos trabalhadores", "correct": false },
+          { "text": "A prefeitura", "correct": false }
+        ]
+      },
+      {
+        "question": "O aprendiz tem direito a vale-transporte?",
+        "answers": [
+          { "text": "Sim, como qualquer trabalhador contratado", "correct": true },
+          { "text": "Não, somente maiores de idade", "correct": false },
+          { "text": "Apenas se morar a mais de 5 km da empresa", "correct": false },
+          { "text": "Somente se a empresa quiser", "correct": false }
+        ]
+      }
+    ],
+    "dificil": [
+      {
+        "question": "Qual é a lei que regulamenta a aprendizagem profissional no Brasil?",
+        "answers": [
+          { "text": "Lei nº 10.097/2000", "correct": true },
+          { "text": "Lei nº 8.666/1993", "correct": false },
+          { "text": "Lei nº 12.506/2011", "correct": false },
+          { "text": "Lei nº 9.394/1996", "correct": false }
+        ]
+      },
+      {
+        "question": "Qual percentual de aprendizes uma empresa de médio e grande porte deve contratar?",
+        "answers": [
+          { "text": "De 5% a 15% do quadro de trabalhadores em funções que demandem formação profissional", "correct": true },
+          { "text": "Exatamente 10% de todos os empregados", "correct": false },
+          { "text": "Apenas 5% dos funcionários", "correct": false },
+          { "text": "Não existe percentual definido em lei", "correct": false }
+        ]
+      },
+      {
+        "question": "O aprendiz pode trabalhar em atividades insalubres ou perigosas?",
+        "answers": [
+          { "text": "Não, é proibido por lei", "correct": true },
+          { "text": "Sim, desde que use EPI", "correct": false },
+          { "text": "Somente após os 18 anos", "correct": false },
+          { "text": "Sim, se autorizado pelos pais", "correct": false }
+        ]
+      },
+      {
+        "question": "O que acontece quando o aprendiz completa 24 anos?",
+        "answers": [
+          { "text": "O contrato é encerrado automaticamente, salvo se for pessoa com deficiência", "correct": true },
+          { "text": "O contrato vira automaticamente CLT sem prazo determinado", "correct": false },
+          { "text": "A empresa deve demitir o aprendiz com justa causa", "correct": false },
+          { "text": "O contrato pode continuar até os 30 anos", "correct": false }
+        ]
+      },
+      {
+        "question": "O aprendiz pode acumular dois contratos de aprendizagem em empresas diferentes?",
+        "answers": [
+          { "text": "Não, só pode ter um contrato de aprendizagem ativo", "correct": true },
+          { "text": "Sim, desde que a carga horária não ultrapasse 8 horas diárias", "correct": false },
+          { "text": "Sim, mas somente se as empresas forem do mesmo setor", "correct": false },
+          { "text": "Sim, desde que estude em horário noturno", "correct": false }
+        ]
+      }
+    ]
+  }
+  
